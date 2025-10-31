@@ -1,0 +1,33 @@
+.background
+{
+    background: linear-gradient(135deg , #EB5757 , #000000);
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    min-height: 80vh;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    padding: 30px;
+}
+footer{
+    background-color: #000000;
+    color: aliceblue;
+    text-align: center;
+    min-height: 250px;
+    padding: 50px;
+}
+.sociallinks a{
+transition: color , 0.3;
+}
+.sociallinks a:hover{
+    color: yellow;
+}
+ .product{
+    height: 500px;
+    width: 500px;
+}
